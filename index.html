@@ -309,155 +309,15 @@ tailwind.config = {
   </div>
 </section>
 
-<!-- FOOTER LEGAL -->
-<footer id="pp-legal-footer" class="mt-14 border-t border-slate-200 pt-6 pb-8 text-xs text-slate-500">
-  <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-3 px-5">
-    <span id="pp-legal-copy" class="font-medium text-slate-500">© 2026 PromptMagnate Lab · ProPlaza.</span>
-
-    <button
-      type="button"
-      id="pp-legal-tab-btn"
-      aria-expanded="false"
-      aria-controls="pp-legal-drawer"
-      class="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-1.5 font-medium text-slate-700 transition hover:border-brand/60 hover:text-brand-dark focus:outline-none focus:ring-2 focus:ring-brand/40"
-    >
-      <span id="pp-legal-tab-label">Aviso legal y datos</span>
-      <span id="pp-legal-tab-icon" aria-hidden="true" class="text-[11px] opacity-80">▼</span>
-    </button>
-  </div>
-
-  <div
-    id="pp-legal-drawer"
-    role="region"
-    aria-labelledby="pp-legal-panel-title"
-    hidden
-    class="mx-auto mt-3 max-w-5xl px-5"
-  >
-    <div class="rounded-xl border border-slate-200 bg-white p-4 text-left leading-relaxed text-slate-600 shadow-lg space-y-3">
-      <div class="flex items-center justify-between border-b border-slate-200 pb-2">
-        <span id="pp-legal-panel-title" class="text-[11px] font-semibold uppercase tracking-wider text-brand-dark">
-          Marco técnico, privacidad y alcance
-        </span>
-        <button
-          type="button"
-          id="pp-legal-close-btn"
-          aria-label="Cerrar aviso legal"
-          class="text-[11px] font-medium text-slate-500 hover:text-navy"
-        >
-          Cerrar ✕
-        </button>
-      </div>
-
-      <p id="pp-legal-privacy" class="text-xs text-slate-600"></p>
-      <p id="pp-legal-scope" class="text-xs text-slate-600"></p>
-      <p id="pp-legal-summary-note" class="text-[11px] text-slate-500"></p>
-    </div>
+<footer class="mt-14 border-t border-slate-200 pt-6 pb-8 text-xs text-slate-500">
+  <div class="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-5">
+    <span data-i18n="fCopy">© 2026 PromptMagnate Lab · ProPlaza. Vitrina de micro apps.</span>
+    <nav class="flex flex-wrap gap-x-4 gap-y-1">
+      <a href="aviso-legal.html" target="_blank" rel="noopener" class="underline decoration-brand underline-offset-2 font-medium text-navy hover:text-brand transition" data-i18n="fLegal">Aviso legal y datos</a>
+      <a href="terminos-anunciante-proplaza.html" target="_blank" rel="noopener" class="underline decoration-brand underline-offset-2 font-medium text-navy hover:text-brand transition" data-i18n="fTerms">Términos del anunciante</a>
+    </nav>
   </div>
 </footer>
-
-<script>
-(function () {
-  const I18N = {
-    es: {
-      copy: "© 2026 PromptMagnate Lab · ProPlaza. Vitrina de micro apps.",
-      tabLabel: "Aviso legal y datos",
-      panelTitle: "Marco técnico, privacidad y alcance",
-      closeBtn: "Cerrar ✕",
-      closeAria: "Cerrar aviso legal",
-      privacy:
-        "<strong>Privacidad y tratamiento de datos:</strong> ProPlaza opera como vitrina sin cuentas de usuario. Las visitas se miden con <strong>GoatCounter</strong>, conforme a su configuración activa. Cuando eliges un problema en «El mostrador», se registra un evento anónimo (nicho e idioma) en nuestro flujo de <strong>Activepieces</strong>. Si envías el formulario de postulación, los datos ingresados (nombre, correo, app, nicho y descripción del problema) se transmiten a través de <strong>Activepieces</strong> para revisar y gestionar la solicitud; esos servicios pueden procesar o conservar los datos según su configuración y políticas. ProPlaza no los publica en el catálogo ni los comercializa.",
-      scope:
-        "<strong>Descargo de responsabilidad y relación con creadores:</strong> ProPlaza ofrece un espacio de exhibición informativo bajo un esquema <em>&ldquo;tal cual&rdquo;</em> (<em>as-is</em>), sin garantías implícitas ni asesoría legal, contable, fiscal o financiera, y no garantiza que las aplicaciones de terceros estén disponibles, funcionen de forma ininterrumpida o produzcan determinados resultados. Cada creador administra su propio producto, define sus condiciones comerciales, responde por su funcionamiento, soporte y políticas, y gestiona directamente los acuerdos y pagos con los compradores. <strong>ProPlaza no procesa los pagos de los compradores.</strong>",
-      summaryNote:
-        "Aviso resumido. Las condiciones para creadores están en los Términos del anunciante."
-    },
-    en: {
-      copy: "© 2026 PromptMagnate Lab · ProPlaza. Micro apps showcase.",
-      tabLabel: "Legal & Data Notice",
-      panelTitle: "Technical Scope, Privacy & Disclaimer",
-      closeBtn: "Close ✕",
-      closeAria: "Close legal notice",
-      privacy:
-        "<strong>Privacy & Data Handling:</strong> ProPlaza operates as a showcase without user accounts. Visits are measured with <strong>GoatCounter</strong>, under its active configuration. When you pick a problem in “The counter”, an anonymous event (niche and language) is logged in our <strong>Activepieces</strong> workflow. If you submit the application form, the entered details (name, email, app, niche, and problem description) are routed through <strong>Activepieces</strong> to review and process the submission; those services may process or retain the data under their own setup and policies. ProPlaza neither publishes submissions in the catalog nor sells the data.",
-      scope:
-        "<strong>Disclaimer & Creator Relationship:</strong> ProPlaza provides an informational showcase on an <em>&ldquo;as-is&rdquo;</em> basis without implied warranties or legal, accounting, tax, or financial advice, and does not guarantee that third-party applications will remain available, operate continuously, or achieve specific results. Each creator manages their own product, sets their commercial terms, is responsible for their tool's operation, support, and policies, and handles agreements and payments directly with buyers. <strong>ProPlaza does not process buyer payments.</strong>",
-      summaryNote:
-        "Summary notice. The conditions for creators are in the Advertiser Terms."
-    }
-  };
-
-  function detectLang() {
-    const docLang = (document.documentElement.getAttribute("lang") || "").toLowerCase();
-    return docLang.startsWith("en") ? "en" : "es";
-  }
-
-  function applyLang() {
-    const t = I18N[detectLang()];
-
-    const copyEl = document.getElementById("pp-legal-copy");
-    const tabLabelEl = document.getElementById("pp-legal-tab-label");
-    const panelTitleEl = document.getElementById("pp-legal-panel-title");
-    const closeBtnEl = document.getElementById("pp-legal-close-btn");
-    const privacyEl = document.getElementById("pp-legal-privacy");
-    const scopeEl = document.getElementById("pp-legal-scope");
-    const summaryNoteEl = document.getElementById("pp-legal-summary-note");
-
-    if (copyEl) copyEl.textContent = t.copy;
-    if (tabLabelEl) tabLabelEl.textContent = t.tabLabel;
-    if (panelTitleEl) panelTitleEl.textContent = t.panelTitle;
-    if (closeBtnEl) {
-      closeBtnEl.textContent = t.closeBtn;
-      closeBtnEl.setAttribute("aria-label", t.closeAria);
-    }
-    if (privacyEl) privacyEl.innerHTML = t.privacy;
-    if (scopeEl) scopeEl.innerHTML = t.scope;
-    if (summaryNoteEl) summaryNoteEl.textContent = t.summaryNote;
-  }
-
-  function isDrawerOpen() {
-    const drawer = document.getElementById("pp-legal-drawer");
-    return Boolean(drawer && !drawer.hidden);
-  }
-
-  function setDrawerOpen(open) {
-    const drawer = document.getElementById("pp-legal-drawer");
-    const btn = document.getElementById("pp-legal-tab-btn");
-    const icon = document.getElementById("pp-legal-tab-icon");
-    if (!drawer || !btn) return;
-
-    drawer.hidden = !open;
-    btn.setAttribute("aria-expanded", String(open));
-    if (icon) icon.textContent = open ? "▲" : "▼";
-  }
-
-  document.addEventListener("click", function (e) {
-    if (e.target.closest("#pp-legal-tab-btn")) {
-      setDrawerOpen(!isDrawerOpen());
-    } else if (e.target.closest("#pp-legal-close-btn")) {
-      setDrawerOpen(false);
-    }
-  });
-
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape" && isDrawerOpen()) {
-      setDrawerOpen(false);
-      const btn = document.getElementById("pp-legal-tab-btn");
-      if (btn) btn.focus();
-    }
-  });
-
-  // El script principal de la página cambia el atributo lang de <html> al alternar ES/EN:
-  // este observador reacciona a ese cambio y traduce el panel.
-  const htmlObserver = new MutationObserver(applyLang);
-  htmlObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", applyLang, { once: true });
-  } else {
-    applyLang();
-  }
-})();
-</script>
 
 <script>
 (function(){
@@ -508,7 +368,8 @@ const I18N = {
     postL4:'Nicho *', postN0:'Elige un nicho…', postN1:'Cobranza', postN2:'Confección', postN3:'Importación', postN4:'Otro (cuéntanos cuál)',
     postL5:'¿Qué problema resuelve tu app? *', postP5:'Ej: ayuda a peluqueras a cobrar las citas sin llamadas incómodas…',
     postTerms:'Acepto los <a href="terminos-anunciante-proplaza.html" target="_blank" rel="noopener" class="underline decoration-brand underline-offset-2 font-medium text-navy hover:text-brand transition">Términos del anunciante</a> y entiendo que la plaza revisa cada postulación.',
-    postBtn:'Enviar postulación', postOk:'¡Postulación recibida! Te contactamos en menos de 48 horas.'
+    postBtn:'Enviar postulación', postOk:'¡Postulación recibida! Te contactamos en menos de 48 horas.',
+    fCopy:'© 2026 PromptMagnate Lab · ProPlaza. Vitrina de micro apps.', fLegal:'Aviso legal y datos', fTerms:'Términos del anunciante'
   },
   en: {
     tagline:'Niche apps · no middlemen',
@@ -555,7 +416,8 @@ const I18N = {
     postL4:'Niche *', postN0:'Pick a niche…', postN1:'Collections', postN2:'Garment making', postN3:'Importing', postN4:'Other (tell us which)',
     postL5:'What problem does your app solve? *', postP5:'E.g.: helps hair stylists collect for appointments without awkward calls…',
     postTerms:'I accept the <a href="terminos-anunciante-proplaza.html" target="_blank" rel="noopener" class="underline decoration-brand underline-offset-2 font-medium text-navy hover:text-brand transition">Advertiser Terms</a> and understand the plaza reviews every submission.',
-    postBtn:'Submit application', postOk:'Application received! We’ll reach out within 48 hours.'
+    postBtn:'Submit application', postOk:'Application received! We’ll reach out within 48 hours.',
+    fCopy:'© 2026 PromptMagnate Lab · ProPlaza. Micro apps showcase.', fLegal:'Legal & data notice', fTerms:'Advertiser terms'
   }
 };
 let lang='es';
