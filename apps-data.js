@@ -10,6 +10,7 @@ window.PROPLAZA_APPS = [
     nicheLabel: "Cobranza",
     nicheLabelEn: "Collections",
     shortDescription: "Registra deudas y envía recordatorios listos para copiar y enviar por WhatsApp.",
+    shortDescriptionEn: "Track debts and send ready-to-copy payment reminders through WhatsApp.",
     description: "Herramienta para registrar deudas y facilitar el envío de recordatorios de pago por WhatsApp.",
     descriptionEn: "A tool to track debts and make it easier to send payment reminders through WhatsApp.",
     features: [
@@ -34,6 +35,7 @@ window.PROPLAZA_APPS = [
     nicheLabel: "Confección",
     nicheLabelEn: "Garment making",
     shortDescription: "Calcula consumo de tela por talla, con merma, tela angosta y costo estimado.",
+    shortDescriptionEn: "Calculate fabric consumption by size, including waste, narrow fabric and estimated cost.",
     description: "Calculadora de consumo de tela por talla con ajustes de merma, tela angosta y costo estimado.",
     descriptionEn: "A fabric-consumption calculator by size, with waste allowance, narrow-fabric settings and estimated cost.",
     features: [
@@ -58,6 +60,7 @@ window.PROPLAZA_APPS = [
     nicheLabel: "Importación",
     nicheLabelEn: "Importing",
     shortDescription: "Calcula el costo total y el margen real de tus importaciones.",
+    shortDescriptionEn: "Calculate the total cost and real margin of your imports.",
     description: "Herramienta para estimar el costo total y el margen de una importación considerando producto, envío y comisiones.",
     descriptionEn: "A tool to estimate total import cost and margin, including product, shipping and fees.",
     features: [
@@ -82,6 +85,7 @@ window.PROPLAZA_APPS = [
     nicheLabel: "Comercio local",
     nicheLabelEn: "Local commerce",
     shortDescription: "Crea tu tienda online con catálogo y pedidos por WhatsApp, sin programar ni pagar hosting ni comisiones.",
+    shortDescriptionEn: "Create an online store with a product catalog and WhatsApp orders, without coding or hosting fees.",
     description: "App web móvil (PWA) para crear una tienda online con catálogo y pedidos por WhatsApp, sin programar, sin hosting ni comisiones.",
     descriptionEn: "A mobile web app (PWA) to create an online store with a catalog and WhatsApp orders, without coding, hosting fees or sales commissions.",
     slogan: "Tu negocio TOP en el bolsillo de todos",
