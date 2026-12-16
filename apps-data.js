@@ -87,6 +87,8 @@ window.PROPLAZA_APPS = [
     slogan: "Tu negocio TOP en el bolsillo de todos",
     creator: "Manuel Camacho",
     creatorEn: "Manuel Camacho",
+    logo: null,
+    screenshots: [],
     features: [
       "Aplicación web progresiva (PWA)",
       "Catálogo de productos y carrito",
