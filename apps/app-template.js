@@ -35,6 +35,13 @@
     brand.target = "_self";
     header.appendChild(brand);
     header.appendChild(link(english ? "Visit website" : "Visitar sitio web", app.url, "text-sm font-semibold text-teal-700"));
+    var languageButton = el("button", "rounded-full border border-slate-300 px-3 py-2 text-xs font-semibold text-slate-700", english ? "🇬🇧 EN" : "🇪🇸 ES");
+    languageButton.type = "button";
+    languageButton.addEventListener("click", function () {
+      document.documentElement.lang = english ? "es" : "en";
+      render();
+    });
+    header.appendChild(languageButton);
     main.appendChild(header);
 
     var intro = el("section", "rounded-3xl bg-white border border-slate-200 p-6 md:p-9 shadow-sm");
