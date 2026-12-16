@@ -41,6 +41,13 @@
     intro.appendChild(el("p", "text-xs font-bold uppercase tracking-[.2em] text-teal-700 mb-3", english ? "MicroApp profile" : "Ficha de MicroApp"));
     intro.appendChild(el("span", "inline-flex rounded-full bg-amber-50 text-amber-800 border border-amber-200 px-3 py-1 text-xs font-semibold mb-4", english ? app.nicheLabelEn : app.nicheLabel));
     intro.appendChild(el("h1", "text-3xl md:text-4xl font-bold tracking-tight text-slate-800", app.name));
+    if (app.logo) {
+      var logo = el("img", "mt-5 max-h-28 max-w-56 object-contain object-left");
+      logo.src = app.logo;
+      logo.alt = (english ? "Logo of " : "Logotipo de ") + app.name;
+      logo.loading = "lazy";
+      intro.appendChild(logo);
+    }
     if (app.slogan) intro.appendChild(el("p", "mt-2 text-sm font-semibold text-teal-700", app.slogan));
     intro.appendChild(el("p", "mt-4 text-base md:text-lg leading-relaxed text-slate-600", english ? (app.descriptionEn || app.description) : app.description));
     var actions = el("div", "mt-7 flex flex-wrap gap-3");
