@@ -25,7 +25,7 @@
     if (app.brandSuffix) heading.appendChild(node("span", "text-brand", app.brandSuffix));
     article.appendChild(heading);
 
-    article.appendChild(node("p", "text-sm text-slate-600 mt-1.5 leading-relaxed flex-1", app.shortDescription));
+    article.appendChild(node("p", "text-sm text-slate-600 mt-1.5 leading-relaxed flex-1", english ? (app.shortDescriptionEn || app.shortDescription) : app.shortDescription));
 
     var list = node("ul", "mt-4 space-y-1.5 text-[13px] text-slate-600");
     var features = english && app.featuresEn ? app.featuresEn : app.features;
