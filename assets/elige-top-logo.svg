@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 620" role="img" aria-label="Logo elige.top">
+  <defs>
+    <style>
+      .brand-text {
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 700;
+        font-size: 112px;
+        letter-spacing: -2.5px;
+      }
+      .blue { fill: #005bb5; }
+      .orange { fill: #f57c00; }
+    </style>
+  </defs>
+  <path class="blue" fill-rule="evenodd" d="M 225 78 L 118 118 A 196 196 0 1 0 472 288 L 422 288 A 144 144 0 1 1 154 162 L 132 268 L 182 278 L 204 176 L 298 206 L 314 158 Z"/>
+  <path class="orange" d="M 326 226 L 382 282 L 516 116 C 528 101 550 99 565 111 C 580 123 582 145 570 160 L 409 360 C 396 376 372 377 357 362 L 286 290 C 273 277 273 255 286 242 C 299 229 313 213 326 226 Z"/>
+  <text x="300" y="555" text-anchor="middle" class="brand-text"><tspan class="blue">elige</tspan><tspan class="orange">.</tspan><tspan class="orange">top</tspan></text>
+</svg>
