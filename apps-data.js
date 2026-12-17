@@ -89,6 +89,7 @@ window.PROPLAZA_APPS = [
     description: "App web móvil (PWA) para crear una tienda online con catálogo y pedidos por WhatsApp, sin programar, sin hosting ni comisiones.",
     descriptionEn: "A mobile web app (PWA) to create an online store with a catalog and WhatsApp orders, without coding, hosting fees or sales commissions.",
     slogan: "Tu negocio TOP en el bolsillo de todos",
+    logo: "../../assets/elige-top-logo.svg",
     creator: "Manuel Camacho",
     creatorEn: "Manuel Camacho",
     screenshots: [],
