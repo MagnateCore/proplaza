@@ -61,9 +61,9 @@ tailwind.config = {
     <a href="#creadores" target="_self" class="rounded-full border-2 border-navy/20 hover:border-brand/60 text-navy font-semibold px-6 py-3 transition" data-i18n="ctaCreator">¿Eres creador?</a>
   </div>
   <div class="mt-8 flex items-center justify-center gap-6 text-sm text-slate-500">
-    <span><strong class="text-navy font-display">3</strong> <span data-i18n="statApps">apps</span></span>
+    <span><strong class="text-navy font-display">4</strong> <span data-i18n="statApps">apps</span></span>
     <span class="text-slate-300">·</span>
-    <span><strong class="text-navy font-display">3</strong> <span data-i18n="statNiches">nichos</span></span>
+    <span><strong class="text-navy font-display">4</strong> <span data-i18n="statNiches">nichos</span></span>
     <span class="text-slate-300">·</span>
     <span><strong class="text-navy font-display">0%</strong> <span data-i18n="statCommission">comisión por venta</span></span>
   </div>
@@ -78,72 +78,12 @@ tailwind.config = {
       <button data-f="cobranza" onclick="setFilter('cobranza')" class="chip px-4 h-9 rounded-full border border-slate-200 bg-white text-sm font-medium" data-i18n="fCobranza">Cobranza</button>
       <button data-f="confeccion" onclick="setFilter('confeccion')" class="chip px-4 h-9 rounded-full border border-slate-200 bg-white text-sm font-medium" data-i18n="fConfeccion">Confección</button>
       <button data-f="importacion" onclick="setFilter('importacion')" class="chip px-4 h-9 rounded-full border border-slate-200 bg-white text-sm font-medium" data-i18n="fImportacion">Importación</button>
+      <button data-f="comercio" onclick="setFilter('comercio')" class="chip px-4 h-9 rounded-full border border-slate-200 bg-white text-sm font-medium" data-i18n="fComercio">Comercio</button>
     </div>
   </div>
 
   <div id="appGrid" class="grid md:grid-cols-3 gap-5">
-    <!-- COBRADORPRO -->
-    <article class="card rounded-3xl bg-white border border-slate-200/70 p-6 flex flex-col" data-niche="cobranza">
-      <div class="flex items-start justify-between gap-2 mb-4">
-        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-brand to-brand-dark flex items-center justify-center shadow-md shadow-brand/25">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-        </div>
-        <span class="text-[10px] font-bold uppercase tracking-wider rounded-full px-2.5 py-1 bg-miel/15 text-amber-700 border border-miel/30" data-i18n="badgeCobranza">Cobranza</span>
-      </div>
-      <h3 class="font-display font-bold text-lg text-navy">Cobrador<span class="text-brand">Pro</span></h3>
-      <p class="text-sm text-slate-600 mt-1.5 leading-relaxed flex-1" data-i18n="cobDesc">¿Le das fiado y no cobras? Registra deudas y envía recordatorios listos para copiar y enviar por tu WhatsApp.</p>
-      <ul class="mt-4 space-y-1.5 text-[13px] text-slate-600">
-        <li class="flex gap-2"><span class="text-brand font-bold">—</span><span data-i18n="cobF1">Dashboard de deudas por cobrar</span></li>
-        <li class="flex gap-2"><span class="text-brand font-bold">—</span><span data-i18n="cobF2">Recordatorios por WhatsApp en 3 tonos</span></li>
-        <li class="flex gap-2"><span class="text-brand font-bold">—</span><span data-i18n="cobF3">Bilingüe ES/EN · sin instalar nada</span></li>
-      </ul>
-      <div class="mt-5 flex items-center justify-between gap-2 pt-4 border-t border-slate-100">
-        <span class="text-xs text-slate-500" data-i18n="cobBy">App de la casa · PromptMagnate Lab</span>
-        <a href="https://magnatecore.github.io/tapandbuy/venta-cobradorpro.html" target="_blank" class="text-sm font-semibold text-brand hover:text-brand-dark transition" data-i18n="seeApp">Ver app →</a>
-      </div>
-    </article>
-
-    <!-- CORTEPRO -->
-    <article class="card rounded-3xl bg-white border border-slate-200/70 p-6 flex flex-col" data-niche="confeccion">
-      <div class="flex items-start justify-between gap-2 mb-4">
-        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-brand to-brand-dark flex items-center justify-center shadow-md shadow-brand/25">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-        </div>
-        <span class="text-[10px] font-bold uppercase tracking-wider rounded-full px-2.5 py-1 bg-miel/15 text-amber-700 border border-miel/30" data-i18n="badgeConfeccion">Confección</span>
-      </div>
-      <h3 class="font-display font-bold text-lg text-navy">Corte<span class="text-brand">Pro</span></h3>
-      <p class="text-sm text-slate-600 mt-1.5 leading-relaxed flex-1" data-i18n="corDesc">¿Cortas tela a ojo? Calcula consumo por talla con merma, tela angosta y costo estimado. En metros, yardas o pulgadas.</p>
-      <ul class="mt-4 space-y-1.5 text-[13px] text-slate-600">
-        <li class="flex gap-2"><span class="text-brand font-bold">—</span><span data-i18n="corF1">Consumo por talla en vivo</span></li>
-        <li class="flex gap-2"><span class="text-brand font-bold">—</span><span data-i18n="corF2">Merma ajustable y tela angosta</span></li>
-        <li class="flex gap-2"><span class="text-brand font-bold">—</span><span data-i18n="corF3">Bilingüe ES/EN · sin instalar nada</span></li>
-      </ul>
-      <div class="mt-5 flex items-center justify-between gap-2 pt-4 border-t border-slate-100">
-        <span class="text-xs text-slate-500" data-i18n="corBy">App de la casa · PromptMagnate Lab</span>
-        <a href="https://magnatecore.github.io/tapandbuy/venta-cortepro.html" target="_blank" class="text-sm font-semibold text-brand hover:text-brand-dark transition" data-i18n="seeApp2">Ver app →</a>
-      </div>
-    </article>
-
-    <!-- IMPORTAPRO -->
-    <article class="card rounded-3xl bg-white border border-slate-200/70 p-6 flex flex-col" data-niche="importacion">
-      <div class="flex items-start justify-between gap-2 mb-4">
-        <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-brand to-brand-dark flex items-center justify-center shadow-md shadow-brand/25">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-        </div>
-        <span class="text-[10px] font-bold uppercase tracking-wider rounded-full px-2.5 py-1 bg-miel/15 text-amber-700 border border-miel/30" data-i18n="badgeImportacion">Importación</span>
-      </div>
-      <h3 class="font-display font-bold text-lg text-navy">Importa<span class="text-brand">Pro</span></h3>
-      <p class="text-sm text-slate-600 mt-1.5 leading-relaxed flex-1" data-i18n="impDesc">¿Importas de China a ciegas? Calcula tu costo total y margen real en segundos: producto, envío y comisiones.</p>
-      <ul class="mt-4 space-y-1.5 text-[13px] text-slate-600">
-        <li class="flex gap-2"><span class="text-brand font-bold">—</span><span data-i18n="impF1">Costo total y margen real al instante</span></li>
-        <li class="flex gap-2"><span class="text-brand font-bold">—</span><span data-i18n="impF2">Pesos, yuanes o dólares</span></li>
-        <li class="flex gap-2"><span class="text-brand font-bold">—</span><span data-i18n="impF3">Bilingüe ES/EN · sin instalar nada</span></li>
-      </ul>
-      <div class="mt-5 flex items-center justify-between gap-2 pt-4 border-t border-slate-100">
-        <span class="text-xs text-slate-500" data-i18n="impBy">App de la casa · PromptMagnate Lab</span>
-        <a href="https://magnatecore.github.io/tapandbuy/venta-importapro.html" target="_blank" class="text-sm font-semibold text-brand hover:text-brand-dark transition" data-i18n="seeApp3">Ver app →</a>
-      </div>
-    </article>
+    <noscript>Activa JavaScript para consultar el catálogo de aplicaciones.</noscript>
   </div>
 </section>
 
@@ -160,11 +100,11 @@ tailwind.config = {
     <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
       <div class="rounded-2xl bg-[#f6f7f6] p-4">
         <p class="text-[11px] uppercase tracking-wide text-slate-500 font-semibold" data-i18n="m1l">Apps vivas</p>
-        <p class="font-display text-2xl font-bold text-navy mt-1">3</p>
+        <p class="font-display text-2xl font-bold text-navy mt-1">4</p>
       </div>
       <div class="rounded-2xl bg-[#f6f7f6] p-4">
         <p class="text-[11px] uppercase tracking-wide text-slate-500 font-semibold" data-i18n="m2l">Nichos</p>
-        <p class="font-display text-2xl font-bold text-navy mt-1">3</p>
+        <p class="font-display text-2xl font-bold text-navy mt-1">4</p>
       </div>
       <div class="rounded-2xl bg-[#f6f7f6] p-4">
         <p class="text-[11px] uppercase tracking-wide text-slate-500 font-semibold" data-i18n="m3l">Creadores en la plaza</p>
@@ -319,6 +259,8 @@ tailwind.config = {
   </div>
 </footer>
 
+<script src="apps-data.js"></script>
+<script src="apps/catalog.js"></script>
 <script>
 (function(){
 'use strict';
@@ -331,7 +273,7 @@ const I18N = {
     ctaExplore:'Explorar la plaza', ctaCreator:'¿Eres creador?',
     statApps:'apps', statNiches:'nichos', statCommission:'comisión por venta',
     appsTitle:'Las apps',
-    fAll:'Todas', fCobranza:'Cobranza', fConfeccion:'Confección', fImportacion:'Importación',
+    fAll:'Todas', fCobranza:'Cobranza', fConfeccion:'Confección', fImportacion:'Importación', fComercio:'Comercio',
     badgeCobranza:'Cobranza', badgeConfeccion:'Confección', badgeImportacion:'Importación',
     cobDesc:'¿Le das fiado y no cobras? Registra deudas y envía recordatorios listos para copiar y enviar por tu WhatsApp.',
     cobF1:'Dashboard de deudas por cobrar', cobF2:'Recordatorios por WhatsApp en 3 tonos', cobF3:'Bilingüe ES/EN · sin instalar nada',
@@ -379,7 +321,7 @@ const I18N = {
     ctaExplore:'Explore the plaza', ctaCreator:'Are you a creator?',
     statApps:'apps', statNiches:'niches', statCommission:'sales commission',
     appsTitle:'The apps',
-    fAll:'All', fCobranza:'Collections', fConfeccion:'Garment making', fImportacion:'Importing',
+    fAll:'All', fCobranza:'Collections', fConfeccion:'Garment making', fImportacion:'Importing', fComercio:'Commerce',
     badgeCobranza:'Collections', badgeConfeccion:'Garment', badgeImportacion:'Importing',
     cobDesc:'Do you sell on credit and never collect? Log debts and send ready-to-copy payment reminders via your WhatsApp.',
     cobF1:'Debts-due dashboard', cobF2:'WhatsApp reminders in 3 tones', cobF3:'Bilingual ES/EN · nothing to install',
@@ -430,6 +372,7 @@ function apply(){
   document.getElementById('langBtn').textContent=lang==='es'?'🇪🇸 ES':'🇬🇧 EN';
   document.documentElement.lang=lang;
   document.title = lang==='es' ? 'ProPlaza — Micro apps para problemas reales' : 'ProPlaza — Micro apps for real problems';
+  if (window.renderAppCatalog) window.renderAppCatalog(lang);
 }
 window.setFilter=function(f){
   document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c.dataset.f===f));
